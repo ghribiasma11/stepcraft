@@ -1,5 +1,6 @@
 {
   "name": "stepcraft-admin",
+  "description": "StepCraft Admin Dashboard - A modern Vue.js interface for creating and managing guides and step-by-step tutorials.",
   "private": true,
   "version": "0.0.0",
   "type": "module",

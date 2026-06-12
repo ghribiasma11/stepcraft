@@ -1,9 +1,9 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "stepcraft/api",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
+    "description": "StepCraft API - A comprehensive platform for creating and managing step-by-step guides and tutorials using Laravel and REST API.",
+    "keywords": ["laravel", "framework", "guides", "tutorials", "api", "rest"],
     "license": "MIT",
     "require": {
         "php": "^8.3",
