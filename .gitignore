@@ -1,0 +1,57 @@
+# Laravel
+/node_modules
+/vendor
+/.venv
+.env
+.env.local
+.env.*.local
+/storage/logs/*
+/bootstrap/cache/*
+/public/storage
+/storage/debugbar
+.DS_Store
+
+# Dependencies
+node_modules/
+package-lock.json
+composer.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+
+# OS
+.DS_Store
+Thumbs.db
+.env.*.php
+
+# Build output
+dist/
+build/
+.nuxt/
+/dist
+.cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# PHP
+*.log
+/config/database.php
+.phpunit.result.cache
+
+# Testing
+/coverage
+.phpunit.cache
+
+# Misc
+.prettierrc
+.editorconfig
